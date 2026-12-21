@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style>
+  :root {
+    --bg: #f8f6fc;
+    --card: #ffffff;
+    --text: #1c1926;
+    --muted: #5c5670;
+    --accent: #6750a4;
+    --accent-soft: #ece6f8;
+    --border: #e3dcef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f0d15;
+      --card: #1a1724;
+      --text: #f3effa;
+      --muted: #b5adc9;
+      --accent: #d0bcff;
+      --accent-soft: #2e2545;
+      --border: #2c263b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 20px 14px 36px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 24px 20px;
+  }
+  .lang-input { display: none; }
+  .lang-tabs {
+    display: inline-flex;
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: 4px;
+    margin-bottom: 18px;
+    gap: 4px;
+  }
+  .lang-tabs label {
+    padding: 6px 16px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--muted);
+    cursor: pointer;
+    user-select: none;
+  }
+  #lang-es:checked ~ .lang-tabs label[for="lang-es"],
+  #lang-en:checked ~ .lang-tabs label[for="lang-en"] {
+    background: var(--accent);
+    color: var(--card);
+  }
+  .panel { display: none; }
+  #lang-es:checked ~ .panel-es { display: block; }
+  #lang-en:checked ~ .panel-en { display: block; }
+  .badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  h1 {
+    font-size: 24px;
+    line-height: 1.25;
+    margin: 0 0 6px;
+  }
+  .updated {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0 0 20px;
+  }
+  h2 {
+    font-size: 17px;
+    margin: 22px 0 6px;
+    color: var(--accent);
+  }
+  p {
+    margin: 0 0 12px;
+    font-size: 15px;
+  }
+  a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  a:hover { text-decoration: underline; }
+  .footer {
+    margin-top: 24px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <input class="lang-input" type="radio" name="lang" id="lang-es" checked />
+    <input class="lang-input" type="radio" name="lang" id="lang-en" />
+
+    <div class="lang-tabs" role="tablist">
+      <label for="lang-es">Español</label>
+      <label for="lang-en">English</label>
+    </div>
+
+    <div class="panel panel-es">
+      <div class="badge">RuletApps</div>
+      <h1>Política de privacidad — Charadas</h1>
+      <p class="updated">Última actualización: 20 de diciembre de 2026</p>
+
+      <p><strong>Charadas</strong> funciona completamente sin conexión. No requiere cuenta ni registro, no incluye anuncios ni analítica de terceros, y no recopila, almacena en servidores externos, comparte ni vende datos personales de ningún usuario (incluidos menores de edad).</p>
+
+      <h2>Datos almacenados localmente</h2>
+      <p>Tus preferencias de juego, mazos favoritos, configuración de la última sesión (incluidos nombres de equipos o jugadores) y mazos propios se guardan únicamente en el almacenamiento privado de tu dispositivo y se eliminan al desinstalar la app o borrar sus datos. Si tienes activada la copia de seguridad de Android en tu teléfono, el propio sistema operativo puede respaldar estos datos en tu cuenta de Google; RuletApps no tiene acceso a esa copia.</p>
+
+      <h2>Sensores y permisos del dispositivo</h2>
+      <p>La app utiliza vibración (<code>VIBRATE</code>) para la retroalimentación háptica y los sensores de movimiento (gravedad/acelerómetro) en tiempo real durante la partida en modo Inclinación. Estos valores se procesan solo en memoria y nunca se guardan ni transmiten.</p>
+
+      <h2>Acciones iniciadas por el usuario</h2>
+      <p>Al pulsar <strong>Copiar</strong> o <strong>Compartir</strong> en el reporte de una palabra, el texto se coloca en el portapapeles (la app nunca lo lee) o se entrega al selector del sistema Android. El envío o la apertura de enlaces externos depende exclusivamente de las aplicaciones que elijas.</p>
+
+      <h2>Contenido para adultos</h2>
+      <p>El contenido marcado como +18 está desactivado por defecto y se controla de forma local desde los ajustes de la aplicación.</p>
+
+      <h2>Contacto</h2>
+      <p>Si tienes dudas sobre esta política, puedes escribir a <a href="mailto:ruletapps.dev@gmail.com">ruletapps.dev@gmail.com</a>.</p>
+
+      <div class="footer">© 2026 RuletApps · Charadas</div>
+    </div>
+
+    <div class="panel panel-en">
+      <div class="badge">RuletApps</div>
+      <h1>Privacy Policy — Charades</h1>
+      <p class="updated">Last updated: December 20, 2026</p>
+
+      <p><strong>Charades</strong> works completely offline. It does not require an account or sign-up, contains no ads or third-party analytics, and does not collect, store on external servers, share, or sell personal data from any user (including children).</p>
+
+      <h2>Locally stored data</h2>
+      <p>Your game preferences, favorite decks, last session settings (including team or player names), and custom decks are stored solely in your device's private storage and are deleted when you uninstall the app or clear its data. If Android backup is enabled on your device, the operating system may back up this data to your Google account; RuletApps does not have access to that backup.</p>
+
+      <h2>Sensors and device permissions</h2>
+      <p>The app uses vibration (<code>VIBRATE</code>) for haptic feedback and motion sensors (gravity/accelerometer) in real time during Tilt mode gameplay. These readings are processed solely in memory and are never stored or transmitted.</p>
+
+      <h2>User-initiated actions</h2>
+      <p>When you tap <strong>Copy</strong> or <strong>Share</strong> in a word report, the text is placed on your clipboard (the app never reads it) or passed to the Android system share sheet. Sending content or opening external links depends strictly on the apps you choose.</p>
+
+      <h2>Adult content</h2>
+      <p>Content marked as 18+ is disabled by default and controlled locally in the app settings.</p>
+
+      <h2>Contact</h2>
+      <p>If you have any questions about this policy, you can contact <a href="mailto:ruletapps.dev@gmail.com">ruletapps.dev@gmail.com</a>.</p>
+
+      <div class="footer">© 2026 RuletApps · Charades</div>
+    </div>
+  </div>
+</body>
+</html>
