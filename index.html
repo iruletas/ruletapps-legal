@@ -54,17 +54,25 @@
   }
   h1 {
     font-size: 24px;
-    margin: 0 0 6px;
+    line-height: 1.25;
+    margin: 0 0 8px;
   }
-  p {
+  .desc {
     margin: 0 0 20px;
     color: var(--muted);
     font-size: 15px;
+  }
+  .desc .en {
+    display: block;
+    margin-top: 2px;
+    font-size: 14px;
+    opacity: 0.85;
   }
   .app-link {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 12px;
     padding: 14px 16px;
     border: 1px solid var(--border);
     border-radius: 14px;
@@ -77,6 +85,7 @@
     color: var(--accent);
     font-size: 13px;
     font-weight: 600;
+    white-space: nowrap;
   }
   .app-link:hover {
     border-color: var(--accent);
@@ -100,15 +109,18 @@
   <div class="container">
     <div class="badge">RuletApps</div>
     <h1>Políticas de privacidad / Privacy Policies</h1>
-    <p>Documentos legales de las aplicaciones publicadas por RuletApps.</p>
+    <p class="desc">
+      Documentos legales de las aplicaciones publicadas por RuletApps.
+      <span class="en">Legal documents for apps published by RuletApps.</span>
+    </p>
 
     <a class="app-link" href="charades.html">
       Charadas / Charades
-      <span>Ver política →</span>
+      <span>Ver / View →</span>
     </a>
 
     <div class="footer">
-      Contacto: <a href="mailto:ruletapps.dev@gmail.com">ruletapps.dev@gmail.com</a> · © 2026 RuletApps
+      Contacto / Contact: <a href="mailto:ruletapps.dev@gmail.com">ruletapps.dev@gmail.com</a> · © 2026 RuletApps
     </div>
   </div>
 </body>
