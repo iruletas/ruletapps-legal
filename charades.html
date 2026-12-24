@@ -124,15 +124,18 @@
     <div class="panel panel-es">
       <div class="badge">RuletApps</div>
       <h1>Política de privacidad — Charadas</h1>
-      <p class="updated">Última actualización: 22 de diciembre de 2026</p>
+      <p class="updated">Última actualización: 24 de diciembre de 2026</p>
 
-      <p><strong>Charadas</strong> está diseñada para jugarse sin conexión. No requiere cuenta ni registro, no incluye anuncios ni analítica de terceros, y no vende ni comparte datos personales de ningún usuario (incluidos menores de edad).</p>
+      <p><strong>Charadas</strong> está diseñada para jugarse sin conexión. No requiere cuenta ni registro, no incluye anuncios ni seguimiento publicitario, y no vende datos personales de ningún usuario (incluidos menores de edad).</p>
 
       <h2>Datos almacenados localmente</h2>
       <p>Tus preferencias de juego, mazos favoritos, configuración de la última sesión (incluidos nombres de equipos o jugadores) y mazos propios se guardan únicamente en el almacenamiento privado de tu dispositivo y se eliminan al desinstalar la app o borrar sus datos. Si tienes activada la copia de seguridad de Android en tu teléfono, el propio sistema operativo puede respaldar estos datos en tu cuenta de Google; RuletApps no tiene acceso a esa copia.</p>
 
       <h2>Sensores y permisos del dispositivo</h2>
-      <p>La app utiliza vibración (<code>VIBRATE</code>) para la retroalimentación háptica y los sensores de movimiento (gravedad/acelerómetro) en tiempo real durante la partida en modo Inclinación. Estos valores se procesan solo en memoria y nunca se guardan ni transmiten. El permiso de red (<code>INTERNET</code>) se incluye únicamente para enviar reportes voluntarios de palabras cuando el usuario lo decide.</p>
+      <p>La app utiliza vibración (<code>VIBRATE</code>) para la retroalimentación háptica y los sensores de movimiento (gravedad/acelerómetro) en tiempo real durante la partida en modo Inclinación. Estos valores se procesan solo en memoria y nunca se guardan ni transmiten. El permiso de red (<code>INTERNET</code>) se utiliza únicamente para enviar reportes voluntarios de palabras cuando el usuario lo decide y para recibir notificaciones push opcionales mediante Firebase Cloud Messaging. En Android 13 o superior, el permiso de notificaciones (<code>POST_NOTIFICATIONS</code>) es opcional: se solicita una sola vez al entrar por primera vez a la app y puedes gestionarlo en cualquier momento desde <em>Ajustes &gt; Personalización &gt; Notificaciones</em>.</p>
+
+      <h2>Notificaciones push (Firebase Cloud Messaging)</h2>
+      <p>Charadas utiliza <strong>Firebase Cloud Messaging (FCM)</strong>, un servicio de Google LLC, para enviar recordatorios ocasionales de juego y avisos de nuevos mazos según el idioma activo de la aplicación (mediante suscripciones a temas genéricos de idioma, sin asociarlos a cuentas personales). Para entregar estos mensajes, el SDK de Firebase gestiona un token técnico de mensajería e identificador de instalación del dispositivo transmitido de forma cifrada a los servidores de Google. Puedes desactivar las notificaciones en cualquier momento desde <em>Ajustes &gt; Personalización &gt; Notificaciones</em> dentro de la app o desde los ajustes de Android.</p>
 
       <h2>Reportes voluntarios de palabras</h2>
       <p>Cuando pulsas <strong>Enviar</strong> dentro del diálogo para reportar una palabra, la app realiza una única solicitud segura a Google Forms con la palabra reportada, el identificador del mazo, el motivo seleccionado, los detalles opcionales que decidas escribir, el idioma activo, el modo de juego y la versión de la app. Este envío no incluye cuentas, identificadores del dispositivo ni datos personales, y no se realiza ningún envío automático en segundo plano.</p>
@@ -149,15 +152,18 @@
     <div class="panel panel-en">
       <div class="badge">RuletApps</div>
       <h1>Privacy Policy — Charades</h1>
-      <p class="updated">Last updated: December 22, 2026</p>
+      <p class="updated">Last updated: December 24, 2026</p>
 
-      <p><strong>Charades</strong> is designed to be played offline. It does not require an account or sign-up, contains no ads or third-party analytics, and does not sell or share personal data from any user (including children).</p>
+      <p><strong>Charades</strong> is designed to be played offline. It does not require an account or sign-up, contains no ads or advertising tracking, and does not sell personal data from any user (including children).</p>
 
       <h2>Locally stored data</h2>
       <p>Your game preferences, favorite decks, last session settings (including team or player names), and custom decks are stored solely in your device's private storage and are deleted when you uninstall the app or clear its data. If Android backup is enabled on your device, the operating system may back up this data to your Google account; RuletApps does not have access to that backup.</p>
 
       <h2>Sensors and device permissions</h2>
-      <p>The app uses vibration (<code>VIBRATE</code>) for haptic feedback and motion sensors (gravity/accelerometer) in real time during Tilt mode gameplay. These readings are processed solely in memory and are never stored or transmitted. The network permission (<code>INTERNET</code>) is included solely to send voluntary word reports when initiated by the user.</p>
+      <p>The app uses vibration (<code>VIBRATE</code>) for haptic feedback and motion sensors (gravity/accelerometer) in real time during Tilt mode gameplay. These readings are processed solely in memory and are never stored or transmitted. The network permission (<code>INTERNET</code>) is used solely to send voluntary word reports when initiated by the user and to receive optional push notifications via Firebase Cloud Messaging. On Android 13 and higher, the notification permission (<code>POST_NOTIFICATIONS</code>) is optional: it is requested once when you first enter the app, and you can manage it at any time from <em>Settings &gt; Personalization &gt; Notifications</em>.</p>
+
+      <h2>Push notifications (Firebase Cloud Messaging)</h2>
+      <p>Charades uses <strong>Firebase Cloud Messaging (FCM)</strong>, a service provided by Google LLC, to deliver occasional play reminders and alerts about new decks based on the active app language (using generic language topics not linked to any personal account). To deliver these messages, the Firebase SDK handles a technical messaging token and Firebase installation identifier transmitted securely to Google servers. You can disable notifications at any time from <em>Settings &gt; Personalization &gt; Notifications</em> inside the app or from Android system settings.</p>
 
       <h2>Voluntary word reports</h2>
       <p>When you tap <strong>Send</strong> inside the word report dialog, the app makes a single request to Google Forms containing the reported word, deck identifier, selected reason, any optional details you choose to type, active language, game mode, and app version. This submission does not include accounts, device identifiers, or personal data, and no requests are sent automatically in the background.</p>
